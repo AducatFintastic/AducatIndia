@@ -1,0 +1,79 @@
+{
+  "OPTIONS": {
+    "qualification": [
+      "Bachelor's degree",
+      "Master's degree",
+      "MBA",
+      "MPhil",
+      "Doctorate / PhD",
+      "Professional qualification (CA, CS, CMA etc.)",
+      "Other"
+    ],
+    "experience": [
+      "0–3 years",
+      "3–5 years",
+      "5–10 years",
+      "10–15 years",
+      "15–20 years",
+      "20+ years"
+    ],
+    "dbaProgramme": [
+      "Doctor of Business Administration (DBA)",
+      "Executive DBA",
+      "Not sure yet"
+    ],
+    "dbaMode": [
+      "Online",
+      "Blended (online + residencies)",
+      "On campus",
+      "Not sure yet"
+    ],
+    "phdMode": [
+      "Full-time",
+      "Part-time",
+      "Not sure yet"
+    ],
+    "phdSpecialisation": [
+      "Management",
+      "Business Administration",
+      "Commerce",
+      "Education",
+      "Computer Science",
+      "Other"
+    ],
+    "countries": [
+      "India",
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Qatar",
+      "Oman",
+      "Kuwait",
+      "Bahrain",
+      "United States",
+      "United Kingdom",
+      "Canada",
+      "Australia",
+      "New Zealand",
+      "Singapore",
+      "Malaysia",
+      "South Africa",
+      "Nigeria",
+      "Kenya",
+      "Ghana",
+      "Nepal",
+      "Bangladesh",
+      "Sri Lanka",
+      "Germany",
+      "France",
+      "Ireland",
+      "Netherlands",
+      "Switzerland",
+      "Other"
+    ]
+  },
+  "universities": [
+    "Duke International University",
+    "Bir Tikendrajit University",
+    "Walfer School of Arts & Sciences"
+  ]
+}
