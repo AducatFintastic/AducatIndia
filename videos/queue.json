@@ -20,8 +20,8 @@
    "EducatIndia"
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-long.mp4",
-  "status": "ready",
-  "video_id": null,
+  "status": "uploaded",
+  "video_id": "pwxPv728uvg",
   "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-long.jpg"
  },
  {
@@ -39,8 +39,8 @@
    "EducatIndia"
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short1.mp4",
-  "status": "ready",
-  "video_id": null
+  "status": "scheduled",
+  "video_id": "9aDS1jRa5Bo"
  },
  {
   "id": "w01-short2",
@@ -57,8 +57,8 @@
    "EducatIndia"
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short2.mp4",
-  "status": "ready",
-  "video_id": null
+  "status": "scheduled",
+  "video_id": "y6iBx_HrDT0"
  },
  {
   "id": "w01-short3",
@@ -75,8 +75,8 @@
    "EducatIndia"
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short3.mp4",
-  "status": "ready",
-  "video_id": null
+  "status": "scheduled",
+  "video_id": "AA-p4sLwJT8"
  },
  {
   "id": "w02-long",
@@ -98,8 +98,8 @@
    "EducatIndia"
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w02-long.mp4",
-  "status": "ready",
-  "video_id": null,
+  "status": "scheduled",
+  "video_id": "tjpkU_BMTik",
   "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w02-long.jpg"
  }
 ]
