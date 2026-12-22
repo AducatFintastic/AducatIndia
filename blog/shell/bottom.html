@@ -1,0 +1,241 @@
+
+<div class="dock" role="region" aria-label="Quick enquiry">
+  <div class="d-info"><div class="d-t">Considering a DBA?</div><div class="d-s">Free counselling call</div></div>
+  <a class="btn" href="#consult" data-cta="dock_enquire">Enquire</a>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="/" aria-label="Educat India — home"><svg class="mk" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+<path d="M32 23 L16 56 L27 56 L32 40 Z" fill="#20303E"/>
+<path d="M32 23 L48 56 L37 56 L32 40 Z" fill="#E5842B"/>
+<path d="M23.5 46 L40.5 46 L38.6 51 L25.4 51 Z" fill="#FFFFFF"/>
+<path d="M32 8 L54 16 L32 24 L10 16 Z" fill="#20303E"/>
+<circle cx="32" cy="16" r="2.1" fill="#E5842B"/>
+<path d="M51 16.8 L54.6 28" stroke="#E5842B" stroke-width="1.9" stroke-linecap="round"/>
+<circle cx="54.7" cy="30.2" r="2.4" fill="#E5842B"/>
+</svg><span class="wm">Educat<i> India</i></span></a>
+        <p class="foot-lede">Independent higher-education advisory. We match ambitious professionals to the doctoral, executive and specialist programmes that genuinely fit — and stay with them from first call to enrolment.</p>
+        <!--ppm--><a class="ppm-brand" href="https://www.pixelpulsem.com" target="_blank" rel="noopener"><span class="ppm-by">A brand of Pixel Pulse Media</span><span class="ppm-chip"><img src="/assets/img/pixelpulsem-logo.webp" alt="Pixel Pulse Media" width="198" height="32" loading="lazy"></span></a><!--/ppm-->
+      </div>
+      <div class="foot-col"><h4>Programmes</h4>
+        <a href="/phd-program">PhD</a><a href="/dba-program">DBA</a><a href="/honorary-dba">Honorary DBA</a><a href="/online-mba">Online MBA</a><a href="/digital-marketing">Digital Marketing</a></div>
+      <div class="foot-col"><h4>Educat India</h4>
+        <a href="/guides">Guides</a><a href="/#universities">Universities</a><a href="/#process">How advising works</a><a href="/#faq">FAQ</a></div>
+      <div class="foot-col"><h4>Get in touch</h4>
+        <a href="#consult">Book a consultation</a><a href="mailto:info@pixelpulsem.com">info@pixelpulsem.com</a><a href="tel:+918368151145">(+91) 836-815-1145</a></div>
+    </div>
+    <div class="foot-bottom">
+      <p>&copy; <span data-year>2026</span> Educat India Advisory. A PixelPulseM initiative. We are not a university and do not award degrees.</p>
+      <div class="r"><a href="/privacy-policy">Privacy</a><span>educatindia.com</span></div>
+    </div>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/918368151145?text=Hi%20Educat%20India%2C%20I%27d%20like%20to%20know%20more%20about%20your%20programmes." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-1.8c1.9 1 4 1.6 6 1.6 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.2 1.1 1.1-4.1-.2-.4c-1-1.6-1.5-3.4-1.5-5.3C5.7 9.9 10.3 5.3 16 5.3S26.3 9.9 26.3 15.6 21.7 25.8 16 25.8zm5.7-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.1.9 2.9 1 3.9.8.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span>Get in touch</span></a>
+<script>/* Educat India — motion that whispers. All progressive; page is fully usable without JS. */
+(function () {
+  var doc = document, root = doc.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Scroll reveal ---- */
+  var reveals = [].slice.call(doc.querySelectorAll('[data-reveal]'));
+  if (reduce || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+    // safety: nothing stays hidden
+    setTimeout(function () { reveals.forEach(function (el) { el.classList.add('in'); }); }, 2600);
+  }
+
+  /* ---- Count-up ---- */
+  function countUp(el) {
+    var target = parseFloat(el.getAttribute('data-count'));
+    var dec = (el.getAttribute('data-dec') || '0') | 0;
+    var pre = el.getAttribute('data-prefix') || '';
+    var suf = el.getAttribute('data-suffix') || '';
+    var comma = el.getAttribute('data-comma') === '1';
+    if (reduce) { el.textContent = pre + fmt(target, dec, comma) + suf; return; }
+    var dur = 1500, t0 = null;
+    function fmt(n, d, c) {
+      var s = n.toFixed(d);
+      if (c) { var p = s.split('.'); p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ','); s = p.join('.'); }
+      return s;
+    }
+    function tick(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + fmt(target * e, dec, comma) + suf;
+      if (p < 1) requestAnimationFrame(tick); else el.textContent = pre + fmt(target, dec, comma) + suf;
+    }
+    // hoist fmt for reduce branch
+    window.__fmt = fmt;
+    requestAnimationFrame(tick);
+  }
+  function fmt(n, d, c) {
+    var s = n.toFixed(d);
+    if (c) { var p = s.split('.'); p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ','); s = p.join('.'); }
+    return s;
+  }
+  var counters = [].slice.call(doc.querySelectorAll('[data-count]'));
+  if (counters.length) {
+    if (reduce || !('IntersectionObserver' in window)) {
+      counters.forEach(function (el) {
+        var t = parseFloat(el.getAttribute('data-count')), d = (el.getAttribute('data-dec') || '0') | 0;
+        el.textContent = (el.getAttribute('data-prefix') || '') + fmt(t, d, el.getAttribute('data-comma') === '1') + (el.getAttribute('data-suffix') || '');
+      });
+    } else {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); } });
+      }, { threshold: 0.5 });
+      counters.forEach(function (el) { cio.observe(el); });
+    }
+  }
+
+  /* ---- Nav scroll state ---- */
+  var nav = doc.querySelector('.nav');
+  function onScroll() { if (nav) nav.classList.toggle('is-scrolled', window.scrollY > 24); }
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* ---- Mobile menu ---- */
+  var toggle = doc.querySelector('.nav-toggle'), mnav = doc.querySelector('.mnav');
+  function setMenu(open) {
+    if (!toggle || !mnav) return;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mnav.classList.toggle('is-open', open);
+    doc.body.style.overflow = open ? 'hidden' : '';
+  }
+  if (toggle) {
+    toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
+    mnav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  }
+
+  /* ---- FAQ accordion ---- */
+  [].slice.call(doc.querySelectorAll('.faq .qbtn')).forEach(function (btn) {
+    var panel = btn.parentElement.querySelector('.ans');
+    var inner = panel.querySelector('.ans-in');
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.height = open ? '0px' : inner.offsetHeight + 'px';
+    });
+    panel.addEventListener('transitionend', function () {
+      if (btn.getAttribute('aria-expanded') === 'true') panel.style.height = 'auto';
+    });
+  });
+
+  /* ---- Hero card carousel ---- */
+  var hcard = doc.querySelector('.hcard');
+  if (hcard) {
+    var slides = [].slice.call(hcard.querySelectorAll('.hslide'));
+    var dots = [].slice.call(hcard.querySelectorAll('.hdots button'));
+    var idx = 0, timer = null;
+    function go(n) {
+      idx = (n + slides.length) % slides.length;
+      slides.forEach(function (s, k) { s.classList.toggle('on', k === idx); });
+      dots.forEach(function (d, k) { d.classList.toggle('on', k === idx); d.setAttribute('aria-selected', k === idx ? 'true' : 'false'); });
+    }
+    function start() { if (reduce) return; stop(); timer = setInterval(function () { go(idx + 1); }, 4800); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); start(); }); });
+    var pv = hcard.querySelector('.hnav.prev'), nx = hcard.querySelector('.hnav.next');
+    if (pv) pv.addEventListener('click', function () { go(idx - 1); start(); });
+    if (nx) nx.addEventListener('click', function () { go(idx + 1); start(); });
+    hcard.addEventListener('mouseenter', stop);
+    hcard.addEventListener('mouseleave', start);
+    go(0); start();
+  }
+
+  /* ---- Sticky consult dock (programme pages): show after hero, hide near footer ---- */
+  var dock = doc.querySelector('.dock');
+  if (dock) {
+    var hero = doc.querySelector('[data-dock-after]');
+    var end = doc.querySelector('[data-dock-stop]');
+    function dockState() {
+      var y = window.scrollY, vh = window.innerHeight;
+      var past = hero ? (y > hero.offsetTop + hero.offsetHeight - 120) : y > 400;
+      var stop = end ? (y + vh > end.offsetTop + 40) : false;
+      dock.classList.toggle('show', past && !stop);
+    }
+    dockState(); window.addEventListener('scroll', dockState, { passive: true });
+  }
+
+  /* ---- Year stamps ---- */
+  [].slice.call(doc.querySelectorAll('[data-year]')).forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  /* ---- Lead form → Google Sheet (window.SITE.sheet) or optimistic fallback ---- */
+  [].slice.call(doc.querySelectorAll('form[data-lead]')).forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (form.querySelector('[name="_hp"]') && form.querySelector('[name="_hp"]').value) return;
+      var msg = form.querySelector('.form-msg');
+      var btn = form.querySelector('[type="submit"]');
+
+      /* ---- validate before sending (forms carry novalidate so we control the copy) ---- */
+      function field(n) { return form.querySelector('[name="' + n + '"]'); }
+      function reject(text, el) {
+        if (msg) { msg.textContent = text; msg.classList.add('err'); }
+        if (el) { el.focus(); }
+        return false;
+      }
+      if (msg) { msg.classList.remove('err'); msg.textContent = ''; }
+      if (!form.checkValidity()) {
+        if (form.reportValidity) form.reportValidity();
+        return reject('Please fill in the highlighted fields.', form.querySelector(':invalid'));
+      }
+      var fPhone = field('phone'), fPin = field('pincode'), fEmail = field('email'), fName = field('name');
+      if (fName && fName.value.trim().length < 2) return reject('Please enter your full name.', fName);
+      if (fPhone && !/^[6-9]\d{9}$/.test(fPhone.value.replace(/\D/g, '').slice(-10))) {
+        return reject('Please enter a valid 10-digit mobile number.', fPhone);
+      }
+      if (fPin && fPin.value && !/^[1-9]\d{5}$/.test(fPin.value.replace(/\D/g, ''))) {
+        return reject('Please enter a valid 6-digit PIN code.', fPin);
+      }
+      if (fEmail && !/^[^@\s]+@[^@\s.]+\.[^@\s]{2,}$/.test(fEmail.value.trim())) {
+        return reject('Please enter a valid email address.', fEmail);
+      }
+
+      if (btn) btn.disabled = true;
+      var endpoint = (window.SITE && window.SITE.sheet) || '';
+      var THANKS = 'thank-you.html';
+      var gone = false;
+      function go() { if (gone) return; gone = true; location.href = THANKS; }
+      if (msg) msg.textContent = 'Sending your request…';
+      if (endpoint) {
+        var params = new URLSearchParams(new FormData(form));
+        params.append('page', location.pathname);
+        var beaconed = false;
+        try { beaconed = !!(navigator.sendBeacon && navigator.sendBeacon(endpoint, params)); } catch (err) {}
+        if (beaconed) {
+          setTimeout(go, 150);
+        } else {
+          fetch(endpoint, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: params.toString() }).then(go).catch(go);
+          setTimeout(go, 2500);
+        }
+      } else { go(); }
+    });
+  });
+})();
+
+
+/* ---- Thank-you page: stamp today's date ---- */
+(function () {
+  var el = document.querySelector('[data-ty-stamp]');
+  if (!el) return;
+  try { el.textContent = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) {}
+})();
+</script>
+<script>window.EI_WA={"number":"918368151145","programme":"","qualification":["Bachelor's degree","Master's degree","MBA","MPhil","Doctorate / PhD","Professional qualification (CA, CS, CMA etc.)","Other"],"experience":["0–3 years","3–5 years","5–10 years","10–15 years","15–20 years","20+ years"]};</script>
+<script src="/assets/js/wa-journey.js" defer></script>
+<script src="/assets/js/enquiry.js" defer></script>
+</body>
+</html>

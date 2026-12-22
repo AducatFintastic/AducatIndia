@@ -1,0 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+*{box-sizing:border-box;margin:0}body{margin:0;font-family:Inter,sans-serif;color:#20303E}
+#c{width:1200px;position:relative;overflow:hidden}
+h1,h2,b.d{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-.02em}
+.brand{font:800 26px 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em}.brand i{font-style:normal;color:#A85614}.dark .brand i{color:#F2A85E}

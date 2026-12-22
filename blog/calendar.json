@@ -1,0 +1,202 @@
+[
+ {
+  "week": 1,
+  "category": "DBA",
+  "title": "Is a DBA worth it in 2027? Cost, duration and career value",
+  "slug": "is-a-dba-worth-it",
+  "primaryKeyword": "is a DBA worth it",
+  "markets": "India, UK, USA, UAE",
+  "form": "dba",
+  "status": "ready"
+ },
+ {
+  "week": 1,
+  "category": "Honorary DBA",
+  "title": "Can you use “Dr.” with an honorary doctorate? Rules in six countries",
+  "slug": "honorary-doctorate-dr-title",
+  "primaryKeyword": "can you use Dr with honorary doctorate",
+  "markets": "UK, USA, India, Australia, South Africa",
+  "form": "honorary-dba",
+  "status": "ready"
+ },
+ {
+  "week": 2,
+  "category": "PhD India",
+  "title": "PhD without NET in India: which routes are open in 2027?",
+  "slug": "phd-without-net-india",
+  "primaryKeyword": "PhD without NET",
+  "markets": "India",
+  "form": "phd",
+  "status": "planned"
+ },
+ {
+  "week": 2,
+  "category": "IIT JEE / NEET",
+  "title": "JEE Main 2027: a last-month revision plan",
+  "slug": "jee-main-2027-revision-plan",
+  "primaryKeyword": "JEE Main 2027 preparation",
+  "markets": "India, Gulf",
+  "form": "general",
+  "status": "planned"
+ },
+ {
+  "week": 3,
+  "category": "Honorary DBA",
+  "title": "Honorary doctorate eligibility: what institutions look for",
+  "slug": "honorary-doctorate-eligibility",
+  "primaryKeyword": "honorary doctorate eligibility",
+  "markets": "India, UAE, Nigeria, UK",
+  "form": "honorary-dba",
+  "status": "planned"
+ },
+ {
+  "week": 3,
+  "category": "DBA",
+  "title": "DBA eligibility: can you apply without an MBA?",
+  "slug": "dba-without-mba",
+  "primaryKeyword": "DBA without MBA",
+  "markets": "India, UAE, USA",
+  "form": "dba",
+  "status": "planned"
+ },
+ {
+  "week": 4,
+  "category": "PhD India",
+  "title": "PhD admission 2027 in India: process, documents and timeline",
+  "slug": "phd-admission-2027-india",
+  "primaryKeyword": "PhD admission 2027",
+  "markets": "India",
+  "form": "phd",
+  "status": "planned"
+ },
+ {
+  "week": 4,
+  "category": "MBA",
+  "title": "Online MBA vs executive MBA vs regular MBA",
+  "slug": "online-mba-vs-executive-mba",
+  "primaryKeyword": "online MBA vs executive MBA",
+  "markets": "India, UAE, UK",
+  "form": "general",
+  "status": "planned"
+ },
+ {
+  "week": 5,
+  "category": "Honorary DBA",
+  "title": "How to spot a fake honorary doctorate: 10 checks",
+  "slug": "fake-honorary-doctorate-checks",
+  "primaryKeyword": "fake honorary doctorate",
+  "markets": "India, South Africa, Nigeria, USA",
+  "form": "honorary-dba",
+  "status": "planned"
+ },
+ {
+  "week": 5,
+  "category": "DBA",
+  "title": "How to write a DBA research proposal, with topic examples",
+  "slug": "dba-research-proposal",
+  "primaryKeyword": "DBA research topics",
+  "markets": "UK, USA, India, Malaysia",
+  "form": "dba",
+  "status": "planned"
+ },
+ {
+  "week": 6,
+  "category": "PhD India",
+  "title": "How to write a PhD research proposal for Indian universities",
+  "slug": "phd-research-proposal-india",
+  "primaryKeyword": "PhD research proposal",
+  "markets": "India",
+  "form": "phd",
+  "status": "planned"
+ },
+ {
+  "week": 6,
+  "category": "Study abroad",
+  "title": "Study abroad in 2027: compare cost, work rights and visas in five countries",
+  "slug": "study-abroad-2027-comparison",
+  "primaryKeyword": "study abroad cost comparison",
+  "markets": "India, Nepal, Nigeria",
+  "form": "general",
+  "status": "planned"
+ },
+ {
+  "week": 7,
+  "category": "Honorary DBA",
+  "title": "Honorary doctorate nomination: documents and profile checklist",
+  "slug": "honorary-doctorate-nomination",
+  "primaryKeyword": "honorary doctorate nomination",
+  "markets": "India, UAE, UK, USA",
+  "form": "honorary-dba",
+  "status": "planned"
+ },
+ {
+  "week": 7,
+  "category": "DBA",
+  "title": "Is an online DBA recognised in India, the UAE and the UK?",
+  "slug": "online-dba-recognition",
+  "primaryKeyword": "online DBA recognition",
+  "markets": "India, UAE, UK",
+  "form": "dba",
+  "status": "planned"
+ },
+ {
+  "week": 8,
+  "category": "PhD India",
+  "title": "Part-time PhD in India: rules, NOC and weekly time plan",
+  "slug": "part-time-phd-india",
+  "primaryKeyword": "part-time PhD in India",
+  "markets": "India",
+  "form": "phd",
+  "status": "planned"
+ },
+ {
+  "week": 8,
+  "category": "Viral topic",
+  "title": "Chosen that week from current education news",
+  "slug": "to-be-chosen",
+  "primaryKeyword": "chosen that week",
+  "markets": "Global",
+  "form": "general",
+  "status": "planned"
+ },
+ {
+  "week": 9,
+  "category": "Honorary DBA",
+  "title": "Honorary doctorate for entrepreneurs: what counts as achievement?",
+  "slug": "honorary-doctorate-for-entrepreneurs",
+  "primaryKeyword": "honorary doctorate for entrepreneurs",
+  "markets": "India, UAE, Singapore",
+  "form": "honorary-dba",
+  "status": "planned"
+ },
+ {
+  "week": 9,
+  "category": "DBA",
+  "title": "DBA for entrepreneurs and CEOs: how to turn your business into research",
+  "slug": "dba-for-entrepreneurs",
+  "primaryKeyword": "DBA for entrepreneurs",
+  "markets": "India, UAE, USA, Singapore",
+  "form": "dba",
+  "status": "planned"
+ },
+ {
+  "week": 10,
+  "category": "PhD India",
+  "title": "PhD in management in India: specialisations, eligibility and careers",
+  "slug": "phd-in-management-india",
+  "primaryKeyword": "PhD in management",
+  "markets": "India",
+  "form": "phd",
+  "status": "planned"
+ },
+ {
+  "week": 10,
+  "category": "MBA",
+  "title": "What to do after an MBA: job, second specialisation, DBA or PhD?",
+  "slug": "what-to-do-after-mba",
+  "primaryKeyword": "what to do after MBA",
+  "markets": "India, UAE, UK, USA",
+  "form": "general",
+  "status": "planned"
+ }
+]
