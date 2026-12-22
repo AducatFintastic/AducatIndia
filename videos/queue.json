@@ -22,7 +22,12 @@
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-long.mp4",
   "status": "uploaded",
   "video_id": "pwxPv728uvg",
-  "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-long.jpg"
+  "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-long.jpg",
+  "social": {
+   "linkedin": "urn:li:ugcPost:7541123729540562944",
+   "instagram": null,
+   "facebook": null
+  }
  },
  {
   "id": "w01-short1",
@@ -40,7 +45,12 @@
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short1.mp4",
   "status": "scheduled",
-  "video_id": "9aDS1jRa5Bo"
+  "video_id": "9aDS1jRa5Bo",
+  "social": {
+   "linkedin": null,
+   "instagram": null,
+   "facebook": null
+  }
  },
  {
   "id": "w01-short2",
@@ -58,7 +68,12 @@
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short2.mp4",
   "status": "scheduled",
-  "video_id": "y6iBx_HrDT0"
+  "video_id": "y6iBx_HrDT0",
+  "social": {
+   "linkedin": null,
+   "instagram": null,
+   "facebook": null
+  }
  },
  {
   "id": "w01-short3",
@@ -76,7 +91,12 @@
   ],
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w01-short3.mp4",
   "status": "scheduled",
-  "video_id": "AA-p4sLwJT8"
+  "video_id": "AA-p4sLwJT8",
+  "social": {
+   "linkedin": null,
+   "instagram": null,
+   "facebook": null
+  }
  },
  {
   "id": "w02-long",
@@ -100,6 +120,11 @@
   "video_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w02-long.mp4",
   "status": "scheduled",
   "video_id": "tjpkU_BMTik",
-  "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w02-long.jpg"
+  "thumb_url": "https://raw.githubusercontent.com/AducatFintastic/AducatIndia/media/videos/w02-long.jpg",
+  "social": {
+   "linkedin": null,
+   "instagram": null,
+   "facebook": null
+  }
  }
 ]
